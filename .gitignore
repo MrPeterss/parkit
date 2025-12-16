@@ -1,0 +1,7 @@
+## Build generated
+*.DS_Store
+.build/
+xcuserdata/
+
+## Secrets
+/SampleApp/Supporting
